@@ -1,0 +1,379 @@
+THE OGLE NUMBER SYSTEM
+A Recursive, Bit-Defined System for Representing Extremely Large Integers
+Classification: Recreational mathematics
+Foundational number: Ogletron
+Default configuration: 8-bit base, 4-level exponent tower
+Status: Custom mathematical notation
+________________
+
+
+1. INTRODUCTION
+The Ogle Number System is a custom mathematical naming and notation system designed to represent extremely large positive integers.
+It began with the creation of the Ogletron, a number originally invented during an experiment involving an increasingly powerful hypothetical phone charger and Google's AI Search.
+As the numerical values became too large for conventional number names to remain useful, the Ogletron was introduced as a named quantity.
+The system subsequently expanded to include:
+• Recursive exponential growth
+• Structured number naming
+• Compressed naming notation
+• Recursive repetition counts
+• Unofficial numerical nicknames
+• Arithmetic within expressions
+• Configurable bit widths
+• Configurable exponent-tower heights
+• Recursive parameter definitions
+Every valid Ogle-number represents a finite positive integer.
+The system is not an established mathematical standard. It is an original recreational notation system.
+________________
+
+
+2. THE ORIGINAL OGLETRON
+The original Ogletron is defined as:
+Ogletron = 100,000 × 10^(256^(256^(256^256)))
+All exponentiation is evaluated from right to left unless parentheses explicitly specify otherwise.
+The exponent tower therefore contains four instances of 256.
+The value 256 was deliberately chosen because:
+256 = 2^8
+This corresponds to the number of possible values representable by an unsigned 8-bit integer.
+The original Ogletron is therefore classified as an 8-bit Ogletron with a tower height of four.
+Its complete configuration name is:
+Ogletron-8B-4T
+________________
+
+
+3. THE FUNDAMENTAL OGLE OPERATION
+Every Ogle-number follows the fundamental construction rule:
+F(x) = 100,000 × 10^x
+The original Ogletron applies this operation to its exponent tower.
+Every subsequent Ogle-number applies the same operation to the numerical value of the preceding Ogle-number.
+Let:
+O₀ = Ogletron
+Then:
+O₀ = F(256^(256^(256^256)))
+O₁ = F(O₀)
+O₂ = F(O₁)
+O₃ = F(O₂)
+And generally:
+Oₙ₊₁ = F(Oₙ)
+This process can continue indefinitely.
+There is no largest Ogle-number.
+________________
+
+
+4. OFFICIAL OGLE NAMING CONVENTION
+The Ogle system uses three primary suffixes:
+TRON — PLEX — PLEXIAN
+The first three members are:
+Ogletron
+Ogleplex
+Ogleplexian
+Afterward, the name extends through additional occurrences of "plexian," with the final suffix identifying the specific stage.
+The initial sequence is:
+Stage
+	Official Name
+	0
+	Ogletron
+	1
+	Ogleplex
+	2
+	Ogleplexian
+	3
+	Ogleplexiantron
+	4
+	Ogleplexianplex
+	5
+	Ogleplexianplexian
+	6
+	Ogleplexianplexiantron
+	7
+	Ogleplexianplexianplex
+	8
+	Ogleplexianplexianplexian
+	The naming convention follows these rules:
+1. Every official name begins with "Ogle."
+2. Each successive name corresponds to one application of F(x).
+3. Additional groups of three stages extend the name with "plexian."
+4. "Tron" and "plex" can only appear at the end of an official name.
+5. "Plexian" can appear multiple times.
+6. The name must preserve the correct progression of the sequence.
+For example:
+VALID: Ogleplexianplexiantron
+INVALID: Ogleplexiantronplexian
+The second example is invalid because "tron" appears in the middle of the name.
+________________
+
+
+5. COMPRESSED NAMING NOTATION
+As the Ogle sequence progresses, official names become impractically long.
+To address this, the system uses compressed notation.
+Example:
+Ogleplexian+371(tron)
+This means:
+Start with "Ogleplexian," append 371 additional occurrences of "plexian," and finish with "tron."
+The general form is:
+Ogleplexian+N(ENDING)
+Where:
+N = Number of additional "plexian" repetitions
+ENDING = tron, plex, or plexian
+The repetition count must be a nonnegative integer.
+This notation is a compressed representation of an official Ogle-number name, not a separate numerical operation.
+The numerical value remains determined by the original recursive Ogle rule.
+________________
+
+
+6. RECURSIVE REPETITION COUNTS
+A repetition count can itself be another Ogle-number.
+Example:
+Ogleplexian+(Ogleplexian+725(tron))(plexian)
+This expression is evaluated from the innermost parentheses outward.
+First, evaluate:
+Ogleplexian+725(tron)
+The resulting Ogle-number's numerical value becomes the repetition count for the outer expression.
+The outer expression then ends with "plexian."
+This permits nested constructions of arbitrary finite depth.
+Each nested expression must eventually resolve to a valid integer.
+________________
+
+
+7. UNOFFICIAL NICKNAMES
+Certain Ogle-numbers have official names too long to write practically.
+The system permits unofficial nicknames for such numbers.
+These nicknames refer to specific members of the existing Ogle sequence.
+They do not establish an independent sequence.
+7.1 Duogletron
+A Duogletron is the first Ogle-number whose complete official name contains at least an Ogletron number of letters.
+The letter-count threshold is the numerical value of the original Ogletron.
+The official name may contain more letters than the threshold.
+It does not need to match the threshold exactly.
+7.2 Trogletron
+A Trogletron is the first Ogle-number whose complete official name contains at least a Duogletron number of letters.
+7.3 Continued Nickname Recursion
+Additional nicknames may be created using the same principle.
+Each nickname identifies the first Ogle-number whose official name contains at least as many letters as the numerical value of the previous nickname.
+The nickname hierarchy can therefore continue indefinitely.
+Examples of nickname variants include:
+Duogletron
+Duogleplex
+Duogleplexian
+Trogletron
+Trogleplex
+Trogleplexian
+These variants identify subsequent members of the original Ogle sequence relative to the named reference point.
+________________
+
+
+8. USING NICKNAMES IN COMPRESSED EXPRESSIONS
+Unofficial nicknames can serve as starting references within compressed expressions.
+Example:
+Duogleplexian+(Trogleplexian+15396(plex))(tron)
+The expression is interpreted from the inside outward.
+First, evaluate:
+Trogleplexian+15396(plex)
+The numerical value of that Ogle-number becomes the repetition count for the outer expression.
+The outer expression begins with the Duogleplexian reference and ends in "tron."
+This allows enormous Ogle-numbers to be represented using comparatively short expressions.
+________________
+
+
+9. ARITHMETIC WITHIN OGLE EXPRESSIONS
+The Ogle system permits ordinary integer arithmetic within its parameter and repetition-count expressions.
+Example:
+Trogleplexian+((Duogleplexian^256)+Trogletron(plex))(tron)
+The repetition count is determined by arithmetic involving other Ogle-numbers.
+Supported mathematical operations may include:
+• Addition
+• Subtraction
+• Multiplication
+• Integer exponentiation
+• Other explicitly defined integer-valued operations
+Normal mathematical order of operations applies.
+Parentheses may be used to override precedence.
+A repetition count must ultimately resolve to a nonnegative integer.
+A bit width or tower height must resolve to a positive integer.
+Arithmetic does not change the fundamental Ogle operation.
+It determines the parameters used by the Ogle naming and construction system.
+________________
+
+
+10. BIT-WIDTH CONFIGURATION
+The original Ogletron uses an exponent-tower base of 256.
+Because 256 = 2^8, the original Ogletron is classified as an 8-bit variant.
+Other positive integer bit widths are permitted.
+The notation is:
+Ogletron-WB
+Where W is the bit width.
+The exponent-tower base is calculated as:
+BASE = 2^W
+Examples:
+Variant
+	Tower Base
+	Ogletron-1B
+	2
+	Ogletron-2B
+	4
+	Ogletron-4B
+	16
+	Ogletron-8B
+	256
+	Ogletron-16B
+	65,536
+	Ogletron-32B
+	4,294,967,296
+	Ogletron-64B
+	2^64
+	Ogletron-128B
+	2^128
+	For example:
+Ogletron-4B = 100,000 × 10^(16^(16^(16^16)))
+The bit width determines the base used in the exponent tower.
+It does not limit the storage capacity or maximum value of the resulting number.
+________________
+
+
+11. EXPONENT-TOWER HEIGHT
+The original Ogletron uses an exponent tower containing four instances of its base.
+The tower height can be configured independently of the bit width.
+The notation is:
+Ogletron-WB-HT
+Where:
+W = Bit width
+H = Tower height
+For example:
+Ogletron-8B-4T
+Means:
+Bit width = 8
+Tower base = 256
+Tower height = 4
+Result:
+Ogletron-8B-4T = 100,000 × 10^(256^(256^(256^256)))
+Another example:
+Ogletron-4B-3T
+Means:
+Bit width = 4
+Tower base = 16
+Tower height = 3
+Result:
+Ogletron-4B-3T = 100,000 × 10^(16^(16^16))
+For clarity, a tower of height one contains one instance of its base.
+A tower of height two contains two instances.
+All towers are evaluated from the top downward.
+________________
+
+
+12. GENERALIZED OGLETRON FORMULA
+Define the tower function:
+TOWER(B, 1) = B
+TOWER(B, H+1) = B^TOWER(B, H)
+Then the generalized Ogletron is:
+Ogletron-WB-HT = 100,000 × 10^TOWER(2^W, H)
+Where:
+W ≥ 1
+H ≥ 1
+Both W and H must be integers.
+This formula defines the starting value for any configured Ogle sequence.
+Subsequent Ogle-numbers are generated using:
+F(x) = 100,000 × 10^x
+The bit width and tower height establish the starting value.
+The Ogle name identifies the number's position within the resulting recursive sequence.
+________________
+
+
+13. RECURSIVE BIT WIDTHS AND TOWER HEIGHTS
+The Ogle system allows the bit width and tower height to be specified using other Ogle-numbers.
+Example:
+Ogletron-(Ogletron-4B-8T)B-(Ogleplexian+(Duogleplexian-8B-2T+256(plexian))(plex))T
+This expression defines an Ogletron whose bit width and tower height are themselves determined by Ogle expressions.
+13.1 Recursive Bit Width
+The bit-width expression is:
+Ogletron-4B-8T
+Let its numerical value be W.
+The outer Ogletron's tower base becomes:
+BASE = 2^W
+13.2 Recursive Tower Height
+The tower-height expression is:
+Ogleplexian+(Duogleplexian-8B-2T+256(plexian))(plex)
+Let its numerical value be H.
+The outer Ogletron's exponent tower therefore contains H copies of its base.
+13.3 Final Construction
+The resulting number is:
+100,000 × 10^TOWER(2^W, H)
+Both W and H are determined by other Ogle expressions.
+This process may be nested to any finite depth.
+Every nested parameter must ultimately resolve to a valid positive integer.
+Expressions with unresolved circular dependencies are not considered valid.
+________________
+
+
+14. MATHEMATICAL PROPERTIES
+14.1 Finite Integers
+Every valid Ogle-number represents a finite positive integer.
+No Ogle-number is mathematically infinite.
+14.2 Binary Representation
+Every Ogle-number can theoretically be represented exactly in binary.
+However, the number of bits required to store the fully expanded integer can be unimaginably large.
+14.3 Compact Representation
+A short Ogle expression can define a number whose complete decimal or binary expansion cannot realistically be stored.
+The compact expression and the fully expanded integer are different forms of representation.
+14.4 Recursive Growth
+Every successive Ogle-number is constructed using:
+F(x) = 100,000 × 10^x
+This produces extremely rapid growth.
+14.5 Unlimited Finite Nesting
+Expressions may contain other Ogle expressions as repetition counts, bit widths, tower heights, or arithmetic operands.
+There is no fixed maximum nesting depth.
+However, every individual expression must be finite and well-defined.
+14.6 No Maximum Value
+There is no largest Ogle-number.
+For any valid Ogle-number, another can be generated by applying F(x).
+________________
+
+
+15. COMPLETE RULE SUMMARY
+The Ogle Number System follows these principles:
+Rule 1: Every Ogle-number is a finite positive integer.
+Rule 2: The fundamental Ogle operation is F(x) = 100,000 × 10^x.
+Rule 3: The original Ogletron uses an exponent tower as its initial exponent.
+Rule 4: The default Ogletron configuration is 8B-4T.
+Rule 5: Every subsequent Ogle-number uses the preceding Ogle-number as its exponent.
+Rule 6: Official names follow the tron, plex, and plexian progression.
+Rule 7: Official names can be compressed using repetition counts.
+Rule 8: Repetition counts can themselves be Ogle-numbers.
+Rule 9: Unofficial nicknames can identify Ogle-numbers based on the length of their official names.
+Rule 10: Nicknames can be used inside compressed expressions.
+Rule 11: Ordinary integer arithmetic is permitted within Ogle expressions.
+Rule 12: Bit widths determine exponent-tower bases using 2^W.
+Rule 13: Tower heights determine the number of repeated bases in the starting exponent tower.
+Rule 14: Bit widths and tower heights can themselves be defined using Ogle expressions.
+Rule 15: Every nested expression must eventually resolve to valid integer parameters.
+Rule 16: There is no maximum Ogle-number or fixed maximum expression depth.
+________________
+
+
+16. FINAL EXAMPLE
+Consider:
+Ogletron-(Ogletron-4B-8T)B-(Ogleplexian+(Duogleplexian-8B-2T+256(plexian))(plex))T
+This expression demonstrates several capabilities simultaneously:
+1. The outer number is an Ogletron.
+2. Its bit width is determined by another Ogletron.
+3. Its tower height is determined by a compressed Ogle expression.
+4. That compressed expression uses an unofficial nickname.
+5. The nickname has its own bit-width and tower-height configuration.
+6. The nested expression uses an integer repetition count.
+7. All components ultimately resolve to finite integers.
+8. The final result follows the same fundamental Ogle construction rule as the original Ogletron.
+Despite its complexity, the expression represents a single finite positive integer.
+________________
+
+
+17. CONCLUSION
+The Ogle Number System is a custom recursive notation framework for constructing and naming extremely large integers.
+Its defining characteristics are:
+Exponential recursion, bit-defined exponent towers, recursive naming, compressed expressions, and nested integer parameters.
+The original Ogletron is:
+100,000 × 10^(256^(256^(256^256)))
+Its complete configuration name is:
+Ogletron-8B-4T
+Every subsequent Ogle-number builds upon the same underlying operation.
+The system allows increasingly complex numbers to be described using finite expressions, even when their expanded values and official names are too large to represent physically.
+The Ogle system is intended as a recreational mathematical construction rather than a replacement for established mathematical notation.
+Origin: Invented while experimenting with increasingly absurd hypothetical phone-charger power levels and testing how Google's AI Search responded to extremely large numbers.
+What began as an attempt to overwhelm an AI's numerical vocabulary developed into a configurable, recursively defined family of enormous integers.
