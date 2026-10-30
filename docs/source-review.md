@@ -36,7 +36,7 @@ Checked the width/base table using `2^W`, tower heights one through three using 
 
 ## Unresolved syntax retained explicitly
 
-- The Quaogle stress-test string supplied in the ZIP has one unmatched closing parenthesis immediately before `-8B-4T`. It is preserved verbatim and labeled experimental. No grouping correction is inferred.
+- **Resolved by author correction (2026-10-30):** The ZIP’s Quaogle stress test contained an extra closing parenthesis immediately before `-8B-4T`. The author confirmed it was a leftover and supplied the corrected string. Both displayed copies now use that exact correction and have balanced parentheses; the example remains experimental for the other grammar questions below.
 - The original permits further nickname recursion, but the specific `Quaogle` labels come from the later ZIP experiment.
 - The ZIP clarifies that `479371` in that stress test means additional naming repetitions, not ordinary numerical addition. This intended meaning does not settle the full string's grammar.
 - A formal grammar, naming-extension versus arithmetic `+` precedence, case sensitivity, configuration suffix scope, and the exact mapping of compressed nickname references to official stages remain unspecified in full.

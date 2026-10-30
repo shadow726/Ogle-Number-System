@@ -25,6 +25,11 @@ The notation is evolving. Historical dates and semantic versions are not assigne
 - Flagged the supplied Quaogle stress test's unmatched parenthesis without inventing a correction.
 - Recorded consistency checks and remaining specification questions in `docs/source-review.md`.
 
+## Author correction — 2026-10-30
+
+- Removed the extra closing parenthesis before `-8B-4T` in both Quaogle stress-test examples, using the author’s exact corrected expression.
+- Marked the parenthesis issue resolved in the consistency review; other experimental grammar questions remain open.
+
 ## Future work
 
 - Formal grammar and precedence rules.

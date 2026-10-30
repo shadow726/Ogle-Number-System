@@ -25,11 +25,11 @@ Evaluate the inner Trogle-based name, use its value as the repetition count for 
 ## Quaogle stress test (experimental)
 
 ```text
-Quaogleplexian+(duogleplexian-4B-256T+((trogleplexian-32B-12T)+479371(tron))(plexian))(plex))-8B-4T
+Quaogleplexian+(duogleplexian-4B-256T+((trogleplexian-32B-12T)+479371(tron))(plexian))(plex)-8B-4T
 ```
 
 The author's intended interpretation uses three nested nickname layers with different configurations. In the innermost construction, `479371` counts **additional `plexian` repetitions**, rather than being ordinary addition to the finished Trogle-number's value. The resulting inner number determines a repetition count in the next layer.
 
 The full grammar for nested nickname, parameter, and repetition syntax has not yet been finalized; this example is retained as an author-supplied test case.
 
-**Consistency note:** As supplied, the stress-test string has an unmatched closing parenthesis before `-8B-4T`. Its lowercase inner nickname spellings also have no documented case-sensitivity rule. The string is preserved verbatim as experimental input, not presented as validated syntax; its grouping and suffix scope require author clarification.
+**Author correction (2026-10-30):** Removed the extra closing parenthesis before `-8B-4T`, confirmed by the author as a leftover from an earlier expression. Parentheses are now balanced. The example remains experimental because the full grammar, suffix scope, and case-sensitivity rules are not finalized.

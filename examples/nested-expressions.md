@@ -47,9 +47,9 @@ The outer tower's bit width and height are determined by inner Ogle expressions.
 ## 7. Quaogle stress test (experimental)
 
 ```text
-Quaogleplexian+(duogleplexian-4B-256T+((trogleplexian-32B-12T)+479371(tron))(plexian))(plex))-8B-4T
+Quaogleplexian+(duogleplexian-4B-256T+((trogleplexian-32B-12T)+479371(tron))(plexian))(plex)-8B-4T
 ```
 
 Here `479371` denotes additional `plexian` repetitions within the nested Trogle-based naming construction, **not** arithmetic addition to a completed Trogle-number. See [nickname notes](../docs/nicknames-and-nesting.md).
 
-The supplied string has an unmatched closing parenthesis before `-8B-4T` and is not a validated worked expression. Its intended grouping remains unresolved.
+The extra closing parenthesis before `-8B-4T` was removed at the author’s direction on 2026-10-30. Parentheses are now balanced; the example remains experimental pending the full grammar and suffix-scope rules.
