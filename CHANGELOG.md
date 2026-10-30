@@ -30,6 +30,11 @@ The notation is evolving. Historical dates and semantic versions are not assigne
 - Removed the extra closing parenthesis before `-8B-4T` in both Quaogle stress-test examples, using the author’s exact corrected expression.
 - Marked the parenthesis issue resolved in the consistency review; other experimental grammar questions remain open.
 
+## License and authorship — 2026-10-30
+
+- Licensed the project documentation and examples under CC BY 4.0, with the full license in `LICENSE`.
+- Identified Wolf (`shadow726`) as the authoritative author in the README and supplied suggested attribution.
+
 ## Future work
 
 - Formal grammar and precedence rules.

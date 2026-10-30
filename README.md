@@ -27,3 +27,15 @@ Exponentiation is right-associative. Each subsequent Ogle-number applies `F` to 
 The [original 17-section Google Doc](https://docs.google.com/document/d/1hInUHMNR1seBhGFn8eq6CSvGpqxckMRFD4Qb-boT5gE/edit) is the authoritative reference for the mathematical definitions. The attached documentation ZIP supplies the separately labeled later author clarifications and experimental examples. See the source review for differences, derivations, and unresolved syntax.
 
 **Status:** Original, evolving recreational notation—not an established mathematical standard. Based on the original 17-section specification, with later clarifications identified separately.
+
+## Author
+
+The Ogle Number System was created by **Wolf**, known on GitHub as [**shadow726**](https://github.com/shadow726). Wolf (`shadow726`) is the authoritative author of the system and its clarifications.
+
+## License
+
+Copyright © 2026 Wolf (shadow726).
+
+This project’s documentation and examples are licensed under the [Creative Commons Attribution 4.0 International license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](LICENSE) for the full terms.
+
+Suggested attribution: “The Ogle Number System by Wolf (shadow726), https://github.com/shadow726/Ogle-Number-System, licensed under CC BY 4.0.” When sharing adaptations, indicate any changes as required by the license.
